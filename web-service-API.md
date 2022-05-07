@@ -1,5 +1,5 @@
 ## Overview
-RainbowSixSeige API is a JSON-based API that can be used to search a list of characters and weapons in Genshin Impact.
+GenshinImpact API is a JSON-based API that can be used to search a list of characters and weapons in Genshin Impact.
 
 
 
