@@ -28,6 +28,7 @@ content-type: application/json
 
 * Response: status code 200
 * Body
+```
 {
   "Characters": [
     {
@@ -39,7 +40,7 @@ content-type: application/json
     ...
     ]
 }
-
+```
 
 * Example Response:
 { 
