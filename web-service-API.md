@@ -21,6 +21,7 @@ content-type: application/json
 
 ## Genshin Impact API
 
+### Genshin Impact Characters
 * Request: GET /api/GenshinImpact/Characters
 * Header: 
 content-type: application/json
@@ -173,6 +174,8 @@ id (Integer): identifier id of the character.
 {"message": "String"}
 ```
 
+
+### Genshin Impact Characters
 * Request: GET /api/GenshinImpact/Weapons
 * Header: 
 content-type: application/json
