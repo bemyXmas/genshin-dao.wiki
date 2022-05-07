@@ -172,3 +172,167 @@ id (Integer): identifier id of the character.
 ```
 {"message": "String"}
 ```
+
+* Request: GET /api/GenshinImpact/Weapons
+* Header: 
+content-type: application/json
+
+
+* Response: status code 200
+* Body
+```
+{
+  "Weapons": [
+    {
+      "id": 1,
+      "name": "Wolf's Gravestone",
+      "main-stats": 608,
+      "sub-stats" ATK 49.6%,
+      "stars": "5-Stars",
+      "weapon-type": "Claymore",
+    },
+    ...
+    ]
+}
+```
+
+* Example Response:
+```
+{ 
+  "Weapons": [
+    {
+      "id": Integer,
+      "name": String,
+      "main-stats": Integer,
+      "sub-stats" String,
+      "stars": String,
+      "weapon-type": String
+    }
+  ]
+}
+```
+
+### Get Weapons by id
+
+* Request: 
+GET /api/GenshinImpact/Weapons/id/{id}
+
+* Parameter: id (integer): identifier number of Weapons.
+* Response: status code 200
+* Body
+```
+{
+  "Weapons": 
+    {
+      "id": 1,
+      "name": "Wolf's Gravestone",
+      "main-stats": 608,
+      "sub-stats" ATK 49.6%,
+      "stars": "5-Stars",
+      "weapon-type": "Claymore",
+    }
+}
+```
+* Example Response:
+```
+{ 
+  "Weapons": [
+    {
+      "id": Integer,
+      "name": String,
+      "main-stats": Integer,
+      "sub-stats" String,
+      "stars": String,
+      "weapon-type": String
+    }
+  ]
+}
+```
+
+### Get Weapons by name
+
+* Request: 
+GET /api/GenshinImpact/Weapons/name/{name}
+
+* Parameter: name (string): name of Weapons.
+* Response: status code 200
+* Body
+```
+{
+  "Weapons": 
+    {
+      "id": 1,
+      "name": "Wolf's Gravestone",
+      "main-stats": 608,
+      "sub-stats" ATK 49.6%,
+      "stars": "5-Stars",
+      "weapon-type": "Claymore",
+    }
+}
+```
+* Example Response:
+```
+{ 
+  "Weapons": [
+    {
+      "id": Integer,
+      "name": String,
+      "main-stats": Integer,
+      "sub-stats" String,
+      "stars": String,
+      "weapon-type": String
+    }
+  ]
+}
+```
+
+### Add Weapons
+* Request: POST /api/GenshinImpact/add_weapon
+* Parameter:
+```
+id (Integer): identifier id of the weapon.
+weapon_name (String): identifier name of the weapon.
+stars (String): stars of the weapon.
+weapon-type (String): weapon-type of the weapon.
+```
+* Response: status code 201
+* Body
+```
+{"message": "Added weapon successfully!"}
+```
+* Example Response:
+```
+{"message": "String"}
+```
+
+### Update weapon
+* Request: PUT /api/GenshinImpact/weapons
+* Parameter:
+```
+weapon_name (String): identifier name of the weapon.
+```
+* Response: status code 201
+* Body
+```
+{"message": "Update weapon name successfully!"}
+```
+* Example Response:
+```
+{"message": "String"}
+```
+
+### Delete weapon
+* Request: DELETE /api/GenshinImpact/weapons/id/{id}
+* Parameter:
+```
+id (Integer): identifier id of the weapon.
+```
+* Response: status code 201
+* Body
+```
+{"message": "Deleted weapon successfully!"}
+```
+* Example Response:
+```
+{"message": "String"}
+```
