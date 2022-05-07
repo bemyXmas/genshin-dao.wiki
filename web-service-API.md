@@ -43,6 +43,7 @@ content-type: application/json
 ```
 
 * Example Response:
+```
 { 
   "Characters": [
     {
@@ -53,7 +54,7 @@ content-type: application/json
     }
   ]
 }
-
+```
 
 ### Get Characters by id
 
@@ -63,7 +64,7 @@ GET /api/GenshinImpact/Characters/id/{id}
 * Parameter: id (integer): identifier number of Character.
 * Response: status code 200
 * Body
-
+```
 {
   "Character": 
     {
@@ -73,8 +74,9 @@ GET /api/GenshinImpact/Characters/id/{id}
       "weapon-type": "	Sword",
     }
 }
-
+```
 * Example Response:
+```
 { 
   "Character": [
     {
@@ -85,3 +87,4 @@ GET /api/GenshinImpact/Characters/id/{id}
     }
   ]
 }
+```
