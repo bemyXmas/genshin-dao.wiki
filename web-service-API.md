@@ -175,7 +175,7 @@ id (Integer): identifier id of the character.
 ```
 
 
-### Genshin Impact Characters
+### Genshin Impact Weapons
 * Request: GET /api/GenshinImpact/Weapons
 * Header: 
 content-type: application/json
