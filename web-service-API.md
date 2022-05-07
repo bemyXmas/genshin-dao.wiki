@@ -71,7 +71,7 @@ GET /api/GenshinImpact/Characters/id/{id}
       "id": 1,
       "name": "Albedo",
       "stars": "5-Stars",
-      "weapon-type": "	Sword",
+      "weapon-type": "Sword",
     }
 }
 ```
@@ -82,9 +82,93 @@ GET /api/GenshinImpact/Characters/id/{id}
     {
       "id": Integer,
       "name": String,
-      "side": String,
-      "talent": String
+      "stars": String,
+      "weapon-type": String
     }
   ]
 }
+```
+
+### Get Characters by name
+
+* Request: 
+GET /api/GenshinImpact/Characters/name/{name}
+
+* Parameter: name (string): name of Character.
+* Response: status code 200
+* Body
+```
+{
+  "Character": 
+    {
+      "id": 1,
+      "name": "Albedo",
+      "stars": "5-Stars",
+      "weapon-type": "Sword",
+    }
+}
+```
+* Example Response:
+```
+{ 
+  "Character": [
+    {
+      "id": Integer,
+      "name": String,
+      "stars": String,
+      "weapon-type": String
+    }
+  ]
+}
+```
+
+### Add Character
+* Request: POST /api/GenshinImpact/add_character
+* Parameter:
+```
+id (Integer): identifier id of the character.
+character_name (String): identifier name of the character.
+stars (String): stars of the character.
+weapon-type (String): weapon-type of the character.
+```
+* Response: status code 201
+* Body
+```
+{"message": "Added Character successfully!"}
+```
+* Example Response:
+```
+{"message": "String"}
+```
+
+### Update Character 
+* Request: PUT /api/GenshinImpact/characters
+* Parameter:
+```
+character_name (String): identifier name of the character.
+```
+* Response: status code 201
+* Body
+```
+{"message": "Update Character name successfully!"}
+```
+* Example Response:
+```
+{"message": "String"}
+```
+
+### Delete Character 
+* Request: DELETE /api/GenshinImpact/characters/id/{id}
+* Parameter:
+```
+id (Integer): identifier id of the character.
+```
+* Response: status code 201
+* Body
+```
+{"message": "Deleted Character successfully!"}
+```
+* Example Response:
+```
+{"message": "String"}
 ```
